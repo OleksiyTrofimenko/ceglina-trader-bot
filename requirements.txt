@@ -1,0 +1,25 @@
+# Exchange
+ccxt==4.4.40
+
+# Data
+pandas==2.2.3
+numpy==1.26.4
+
+# Config & validation
+pydantic==2.10.3
+python-dotenv==1.0.1
+
+# Logging
+loguru==0.7.3
+
+# Resilience
+tenacity==9.0.0
+
+# HTTP (Telegram Bot API alerts)
+requests==2.32.3
+
+# Dev / quality
+pytest==8.3.4
+pytest-cov==6.0.0
+ruff==0.8.6
+mypy==1.13.0
